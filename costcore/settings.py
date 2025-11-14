@@ -53,6 +53,9 @@ MIDDLEWARE = [
 ROOT_URLCONF = 'costcore.urls'
 LANGUAGE_CODE = 'es-ar'
 TIME_ZONE = 'America/Argentina/Buenos_Aires'
+LOGIN_URL = 'login'
+LOGIN_REDIRECT_URL = 'product_list'
+LOGOUT_REDIRECT_URL = 'login'
 
 TEMPLATES = [
     {
